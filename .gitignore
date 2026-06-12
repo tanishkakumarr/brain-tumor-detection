@@ -1,0 +1,13 @@
+# Ignore the large trained model file
+*.h5
+*.keras
+
+# Ignore user databases / credentials
+users.json
+
+# Ignore local python environment data
+__pycache__/
+.venv/
+.env
+train/
+test/
